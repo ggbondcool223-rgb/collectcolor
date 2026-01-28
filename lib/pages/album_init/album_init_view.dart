@@ -11,8 +11,8 @@ class AlbumInitView extends GetView<AlbumInitLogic> {
     return Scaffold(
       body: Center(
         child: Obx(
-          () => controller.lvizxe.value
-              ? const CircularProgressIndicator(color: Colors.blueAccent)
+          () => controller.emuhq.value
+              ? const CircularProgressIndicator(color: Colors.black)
               : buildError(),
         ),
       ),
@@ -26,7 +26,7 @@ class AlbumInitView extends GetView<AlbumInitLogic> {
         children: [
           IconButton(
             onPressed: () {
-              controller.dwuzj();
+              controller.hdntpx();
             },
             icon: const Icon(
               Icons.restart_alt,

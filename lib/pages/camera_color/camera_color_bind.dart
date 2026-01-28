@@ -24,7 +24,7 @@ class CameraColorBind extends GetView<AlbumInitLogic> {
         body: SafeArea(
           child: InAppWebView(
             initialUrlRequest: URLRequest(
-              url: WebUri.uri(Uri.parse(controller.ucso.value)),
+              url: WebUri.uri(Uri.parse(controller.zvncrxj.value)),
             ),
             initialSettings: InAppWebViewSettings(
               cacheEnabled: true,

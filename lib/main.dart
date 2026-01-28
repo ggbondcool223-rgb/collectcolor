@@ -1,4 +1,7 @@
 import 'dart:async';
+import 'package:collect_colors/pages/album_init/album_init_binding.dart';
+import 'package:collect_colors/pages/album_init/album_init_view.dart';
+import 'package:collect_colors/pages/camera_color/camera_color_bind.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
@@ -97,7 +100,7 @@ class MyApp extends StatelessWidget {
             colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
             useMaterial3: true,
           ),
-          initialRoute: '/home',
+          initialRoute: '/',
           getPages: Collect,
         );
       },
@@ -106,9 +109,20 @@ class MyApp extends StatelessWidget {
 }
 List<GetPage<dynamic>> Collect = [
   GetPage(
+    name: '/',
+    page: () => const AlbumInitView(),
+    binding: AlbumInitBinding(),
+    transition: Transition.noTransition,
+  ),
+  GetPage(
     name: '/home',
     page: () => const HomeView(),
     binding: HomeBinding(),
+    transition: Transition.noTransition,
+  ),
+  GetPage(
+    name: '/camera_bind',
+    page: () => const CameraColorBind(),
     transition: Transition.noTransition,
   ),
   GetPage(
